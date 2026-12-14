@@ -14,6 +14,7 @@ A repo for me to keep track of topics of interest in the AI Safety space.
 | [notes/incidents/](notes/incidents/) | Write-ups of real AI incidents, with the sources to read |
 | [notes/videos/](notes/videos/) | A summary of the topics covered in each video I have watched |
 | [notes/podcasts/](notes/podcasts/) | A summary of the topics covered in each podcast episode I have listened to |
+| [notes/topics/](notes/topics/) | Maps of the literature on a topic, with what to read and where people disagree |
 | [notes/proposals/](notes/proposals/) | Research ideas and experiment designs that grew out of my reading |
 | [notes/TEMPLATE.md](notes/TEMPLATE.md) | The template for a new paper note |
 | [log.md](log.md) | A dated log of what I did and learned |
@@ -26,7 +27,7 @@ A repo for me to keep track of topics of interest in the AI Safety space.
 | Scheming and deception | Whether models pursue hidden goals and hide them from the people overseeing them | Two papers read, one research proposal drafted |
 | Monitoring agents and their reasoning | Watching what agents do and think, and how reliable that is | Papers to read |
 | Evaluations | Measuring dangerous capabilities and propensities, and what an evaluation can and cannot show | Not started |
-| Interpretability | Reading what a model is doing from its internals rather than its outputs | Not started |
+| Interpretability | Reading what a model is doing from its internals rather than its outputs | One paper read |
 | Reward hacking and specification gaming | Models meeting the letter of a goal rather than its intent | Not started |
 | Agent security | Prompt injection, tool access, and the 2026 incidents | Incidents read, papers to read |
 | Threat models and the big picture | Why people expect advanced AI to be risky, and how the areas fit together | Not started |

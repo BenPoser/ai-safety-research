@@ -4,6 +4,83 @@ What I did and learned, newest first, with a date.
 
 ---
 
+## 2026-12-08: Neuralese
+
+Read Brad Smith's [AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)
+(Microsoft). It mentions agents talking in "neuralese" but cites nothing, so Claude searched for the
+safety literature on it and compiled a map:
+[notes/topics/2026-12-neuralese.md](notes/topics/2026-12-neuralese.md). Papers checked from
+abstracts only; none read yet.
+
+What stood out (Claude's compilation, to check):
+
+- Smith runs two things together: one model reasoning in vectors, and agents passing vectors to each
+  other. The literature treats them separately, and the second is much newer.
+- Korbak et al., already next on my list, is the core of the argument: reading the CoT is a useful
+  window that latent reasoning could close.
+- The 2026 argument is whether OpenAI's reported looped model Astra counts as neuralese, which
+  rests on leaks and on how neuralese is defined.
+- Early interpretability results on small latent models are more hopeful than the forum posts
+  suggest, but none tests a capable model with a reason to hide.
+- If reasoning goes latent, monitoring has to move to activations, which links back to
+  [Persona Vectors](notes/papers/2025-chen-persona-vectors.md).
+- Added a Neuralese section to the reading list under monitoring, and a neuralese track of research
+  papers to "Next up".
+
+Then watched Rob Miles on Computerphile,
+[The AI Language We Can't Read: Neuralese](https://www.youtube.com/watch?v=iuHddnIzKRA). Claude
+summarised it from the transcript:
+[notes/videos/2026-computerphile-miles-neuralese.md](notes/videos/2026-computerphile-miles-neuralese.md).
+
+- His definition of neuralese is the strict one: the vector the model feeds back into itself. A
+  garbled but still textual CoT he would call opaque CoT.
+- Astra, as he describes it, does some neuralese passes between each CoT token, not none at all.
+- His evidence for worry: with no CoT, Astra answers maths questions that take a human about 30
+  minutes, against about 3 for GPT-5.6 Sol. Told to think about something else, it writes an
+  unrelated paragraph and still gets the answer right.
+
+Checked both against the GPT-6 Astra System Card (details in the video note):
+
+- No-CoT maths: confirmed, but it is UK AISI's measurement reported in the card, 30.9 against 3.6
+  minutes, with caveats about contamination and limited testing time.
+- "Think about something else": confirmed as one illustrative example (Table 10), where Astra fills
+  its CoT with a calm scene of a desk and a mug and still answers correctly. The aggregate
+  controllability figures are 60.9% for Astra against 16.1% for Sol (OpenAI) and 93% against 48%
+  (UK AISI).
+- "Most aligned model ever" isn't in the card. It says "better aligned than GPT-5.6 Sol".
+- The card admits a substantial drop in monitorability, but finds Astra can't hide reasoning a task
+  actually needs. OpenAI neither confirms nor denies recurrence.
+
+---
+
+## 2026-11-25: Persona Vectors
+
+Read Chen, Arditi, Sleight, Evans and Lindsey, *Persona Vectors*. Claude wrote up a summary and
+assessment from the full paper, appendices included:
+[notes/papers/2025-chen-persona-vectors.md](notes/papers/2025-chen-persona-vectors.md). My own
+words still to write.
+
+What stood out in the write-up (Claude's draft, to check):
+
+- A cheap, automated recipe: from a trait description to a direction in the model's activations,
+  using contrastive system prompts and a difference in means. Tested on two 7 to 8B chat models.
+- The new parts are before and during training: predicting what a dataset will do to the persona
+  before training on it, and "preventative steering", adding the unwanted direction during
+  fine-tuning so the model doesn't learn it.
+- The vectors carry style as well as the trait. The sycophancy vector is mostly enthusiasm and
+  advertising language, and the hallucination vector is mostly fiction and descriptive writing.
+  "Sycophancy" here is a third sense, alongside Value Leakage's and Wang et al.'s.
+- The traits mostly move together, along something like one good-to-bad assistant axis, which
+  fits mechanism 5 in the [research proposal](notes/proposals/2026-11-preference-ladder.md) but
+  leaves the one-axis reading open.
+- A loss penalty on one direction failed because the model represented the trait elsewhere. So
+  preventative steering may hide a trait from a monitor on the same direction, rather than prevent
+  it.
+- Suggested revisions to the proposal are in the note, not yet made.
+- Next: Scheurer, Balesni and Hobbhahn, *Strategically Deceive their Users*.
+
+---
+
 ## 2026-11-25: AI Revealed Preferences
 
 Read Wang, Lobanova, Arbel, Goldstein and Salib, *AI Revealed Preferences*. Claude wrote it up

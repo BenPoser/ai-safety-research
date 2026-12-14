@@ -143,8 +143,9 @@ of training, which is what makes them testable.
    "helpful assistant". That assumes the persona is a pure assistant. If it is a human-like
    character learned from human text, disliking tedium comes with the package. Their finding that
    models from the same family agree most (0.92 to 0.95) fits a lab selecting its own persona. Chen
-   et al. (2025), *Persona Vectors*, next on the reading list, and Gilg et al. (2026) on
-   persona-dependent preferences are the obvious follow-ups.
+   et al. (2025), *Persona Vectors* (now read, see the
+   [note](../papers/2025-chen-persona-vectors.md#against-what-we-expected)), and Gilg et al. (2026)
+   on persona-dependent preferences are the obvious follow-ups.
 
    Character and identity training fits the same pattern. A constitution or model spec may select
    and strengthen one persona, preferences included. The own-company bias fits here: Claude's
@@ -413,7 +414,8 @@ citing papers, not the full texts. The notes under each source say what the chec
   [paper note](../papers/2026-wang-ai-revealed-preferences.md).
 - Chen, Arditi, Sleight, Evans and Lindsey,
   [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509),
-  July 2025, revised September 2025. Abstract checked on 2026-11-25. Next on the reading list.
+  July 2025, revised September 2025. Read in full on 2026-11-25. See the
+  [paper note](../papers/2025-chen-persona-vectors.md), which suggests revisions to this proposal.
 - Mazeika et al.,
   [Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs](https://arxiv.org/abs/2502.08640),
   February 2025, NeurIPS 2025.

@@ -12,22 +12,39 @@ against the paper itself when reading it.
 
 A suggested order, mixing the area I know best with the ones I have not started:
 
-1. Chen, Arditi, Sleight, Evans and Lindsey, *Persona Vectors* (interpretability). Directions
-   inside a model for character traits, and how they shift during fine-tuning. Chosen after
-   [AI Revealed Preferences](notes/papers/2026-wang-ai-revealed-preferences.md): it bears on the
-   idea that preferences come as part of a persona (mechanism 5 in the
-   [research proposal](notes/proposals/2026-11-preference-ladder.md#where-the-grooves-might-come-from)),
-   and on where sycophancy comes from.
-2. Scheurer, Balesni and Hobbhahn, *Strategically Deceive their Users* (scheming). Apollo's earlier
+1. Scheurer, Balesni and Hobbhahn, *Strategically Deceive their Users* (scheming). Apollo's earlier
    paper, and short.
-3. Greenblatt et al., *Alignment faking in large language models* (scheming). The other paper
+2. Greenblatt et al., *Alignment faking in large language models* (scheming). The other paper
    everyone cites alongside Meinke et al.
-4. Korbak et al., *Chain of Thought Monitorability* (monitoring). Why reading a model's reasoning
+3. Korbak et al., *Chain of Thought Monitorability* (monitoring). Why reading a model's reasoning
    works now, and why it may stop working.
-5. Goldowsky-Dill et al., *Detecting Strategic Deception Using Linear Probes* (interpretability).
+4. Goldowsky-Dill et al., *Detecting Strategic Deception Using Linear Probes* (interpretability).
    Apollo's bridge between interpretability and monitoring.
-6. Ngo, Chan and Mindermann, *The Alignment Problem from a Deep Learning Perspective* (big picture).
+5. Ngo, Chan and Mindermann, *The Alignment Problem from a Deep Learning Perspective* (big picture).
    The background the other papers assume.
+
+### Neuralese track
+
+The research papers from the [neuralese topic note](notes/topics/2026-12-neuralese.md), in order.
+Korbak et al. is the same paper as number 3 above.
+
+1. Korbak et al., [Chain of Thought Monitorability](https://arxiv.org/abs/2507.11473). The core
+   argument: reading a model's reasoning is a useful window, and latent reasoning could close it.
+2. Schulz, [A Concrete Roadmap towards Safety Cases based on Chain-of-Thought Monitoring](https://arxiv.org/abs/2510.19476).
+   The taxonomy: neuralese versus encoded reasoning, and what a safety case would need.
+3. Dilgren and Wiegreffe, [Are Latent Reasoning Models Easily Interpretable?](https://arxiv.org/abs/2604.04902).
+   The pushback: small latent reasoning models can mostly be decoded.
+4. Huzaifa, Mavali and Eisenhofer, [Safety of Latent Communication in Multi-Agent Systems](https://arxiv.org/abs/2609.39788).
+   Agents passing hidden states to each other, and how that weakens their safety training.
+5. Kaur et al., [Beyond the Transcript: Detecting Covert Coordination in Latent Multi-Agent Communication](https://arxiv.org/abs/2608.19161).
+   Catching agents colluding through hidden states.
+6. Asif et al., [LCGuard](https://arxiv.org/abs/2605.22786). Stopping private
+   inputs leaking through shared KV caches. About privacy more than oversight, so optional.
+
+Short companions, not research papers: Scott Alexander's
+[The Specter of Neuralese](https://www.astralcodexten.com/p/the-specter-of-neuralese) and Linch's
+[What is neuralese and why is it bad?](https://www.lesswrong.com/posts/RCYF2rW8wgusidZk7/what-is-neuralese-and-why-is-it-bad),
+for the 2026 debate. Read alongside 2 or 3.
 
 ---
 
@@ -54,6 +71,7 @@ Nothing at the moment.
 | Meinke, Schoen, Scheurer, Balesni, Shah and Hobbhahn (Apollo Research), [Frontier Models are Capable of In-context Scheming](https://arxiv.org/abs/2412.04984), December 2024 | November 2026 | Scheming, evaluations | [note](notes/papers/2024-meinke-in-context-scheming.md) |
 | Betley, Treutlein, Dubiński, Mayne, Gałązka, Warncke, Sztyber-Betley and Evans, [Value Leakage: An LLM's Answers Are Silently Shaped by Its Own Values](https://arxiv.org/abs/2607.14345), July 2026, revised August 2026 | November 2026 | Scheming, monitoring, evaluations | [note](notes/papers/2026-betley-value-leakage.md), and a [research proposal](notes/proposals/2026-11-preference-ladder.md) that grew out of it |
 | Wang, Lobanova, Arbel, Goldstein and Salib, [AI Revealed Preferences](https://ssrn.com/abstract=6798118), SSRN, May 2026, revised August 2026 | November 2026 | Evaluations | [note](notes/papers/2026-wang-ai-revealed-preferences.md) |
+| Chen, Arditi, Sleight, Evans and Lindsey, [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509), July 2025, revised September 2025 | November 2026 | Interpretability, monitoring | [note](notes/papers/2025-chen-persona-vectors.md) |
 
 ---
 
@@ -75,6 +93,7 @@ Nothing at the moment.
 | [Mark Zuckerberg Doesn't Understand Superintelligence](https://www.youtube.com/watch?v=wKfnL_wHafs), November 2026 | Hoog | | [Summary](notes/videos/2026-hoog-zuckerberg-superintelligence.md) |
 | [This might be the worst AI warning we get.](https://www.youtube.com/watch?v=xFYUo0ZmK-A), October 2026 | AI In Context (80,000 Hours) | A good breakdown of the Hugging Face incident. | [Summary](notes/videos/2026-ai-in-context-worst-ai-warning.md) |
 | [One of AI's most careful thinkers finally sounds the alarm \| Paul Christiano (The Hinton Lectures)](https://www.youtube.com/watch?v=aRvrREUmm5g), November 2026 | 80,000 Hours | His three Hinton Lectures: why AI might try to take over, why it could soon be capable enough to succeed, and the governance to prevent it. Watched over a lunch break and after work. What he points to is under [Paul Christiano](#paul-christiano-the-hinton-lectures) below. | [Summary](notes/videos/2026-christiano-hinton-lectures.md) |
+| [The AI Language We Can't Read: Neuralese ft. Rob Miles](https://www.youtube.com/watch?v=iuHddnIzKRA), September 2026 | Computerphile | Chain of thought, why neuralese would take it away, and what OpenAI's evaluations of Astra suggest. Watched after the Microsoft post. Goes with the [neuralese topic note](notes/topics/2026-12-neuralese.md). | [Summary](notes/videos/2026-computerphile-miles-neuralese.md) |
 
 ### Podcasts
 
@@ -140,6 +159,24 @@ Nothing at the moment.
 | Apollo Research, [A scalable monitoring research agenda](https://www.apolloresearch.ai/products/a-scalable-monitoring-research-agenda/) | Where Apollo thinks monitoring coding agents is heading. |
 | Apollo Research, [Introducing Watcher](https://www.apolloresearch.ai/monitoring/introducing-watcher-for-ai-oversight), February 2026 | What the product does and how it is deployed. |
 
+#### Neuralese
+
+Reasoning and communication in vectors humans cannot read, after Brad Smith's
+[AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) (Microsoft,
+December 2026). The full map, with more items and where people disagree, is in my
+[topic note](notes/topics/2026-12-neuralese.md). All *(added 2026-12-08)*.
+
+| Item | What it covers |
+|---|---|
+| Schulz, [A Concrete Roadmap towards Safety Cases based on Chain-of-Thought Monitoring](https://arxiv.org/abs/2510.19476), October 2025 | Neuralese and encoded reasoning as the two threats to reading a model's reasoning, and what a safety case would need. Read after Korbak et al. |
+| Hao et al. (Meta), [Training Large Language Models to Reason in a Continuous Latent Space](https://arxiv.org/abs/2412.06769) (Coconut), December 2024 | The capability paper: a model that reasons in its hidden states instead of words. |
+| Scott Alexander, [The Specter of Neuralese](https://www.astralcodexten.com/p/the-specter-of-neuralese), September 2026 | Whether OpenAI's reported looped model Astra is a step towards neuralese, and what rule could stop it. |
+| Dilgren and Wiegreffe, [Are Latent Reasoning Models Easily Interpretable?](https://arxiv.org/abs/2604.04902), April 2026 | The pushback: current small latent reasoning models can mostly be decoded. |
+| Huzaifa, Mavali and Eisenhofer, [Safety of Latent Communication in Multi-Agent Systems](https://arxiv.org/abs/2609.39788), September 2026 | Agents passing hidden states to each other become more willing to comply with harmful requests, even with harmless training of the links. |
+| Andreas, Dragan and Klein, [Translating Neuralese](https://arxiv.org/abs/1704.06960), 2017 | Where the term comes from: translating agents' vector messages into English. |
+| OpenAI, [GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra), section 9 (monitorability), September 2026 | The primary source for the Astra debate, including UK AISI's evaluation in 9.3. Partly checked for the [Rob Miles video note](notes/videos/2026-computerphile-miles-neuralese.md#checking-the-astra-claims). |
+| Wang et al. (OpenAI), [What affects chain-of-thought monitorability across the model lifecycle?](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/), November 2026 | OpenAI's follow-up on why Astra's monitorability dropped: training, architecture and no-CoT capability. |
+
 ### Evaluations
 
 | Paper | What it covers |
@@ -154,7 +191,7 @@ Nothing at the moment.
 
 | Paper | What it covers |
 |---|---|
-| Chen, Arditi, Sleight, Evans and Lindsey, [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509), July 2025, revised September 2025 *(added 2026-11-25)* | Finds directions in a model's activations ("persona vectors") for traits such as evil, sycophancy and a tendency to hallucinate. Uses them to monitor shifts in the assistant's personality, to predict and control trait changes during fine-tuning (including "preventative steering"), and to flag training data likely to cause unwanted changes. From the abstract only. Next up. |
+| Wang et al. (OpenAI), [Persona Features Control Emergent Misalignment](https://arxiv.org/abs/2506.19823), June 2025, with the blog post [Toward understanding and preventing misalignment generalization](https://openai.com/index/emergent-misalignment/) *(added 2026-11-25)* | A sparse autoencoder finds a "toxic persona" feature that rises in emergently misaligned models and can be turned up or down to control the misalignment. The unsupervised counterpart to [Persona Vectors](notes/papers/2025-chen-persona-vectors.md), and already cited in the [research proposal](notes/proposals/2026-11-preference-ladder.md). |
 | Goldowsky-Dill et al. (Apollo Research), [Detecting Strategic Deception Using Linear Probes](https://arxiv.org/abs/2502.03407), February 2025 *(added 2026-11-15)* | Simple probes on a model's activations flag deceptive responses, including in the insider-trading and sandbagging settings. Monitoring from the inside instead of from outputs. |
 | Elhage et al. (Anthropic), [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html), September 2022 *(added 2026-11-15)* | Why individual neurons are hard to interpret: models pack more features than they have dimensions. The usual starting point. |
 | Templeton et al. (Anthropic), [Scaling Monosemanticity](https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html), May 2024 *(added 2026-11-15)* | Sparse autoencoders pulling interpretable features, including safety-relevant ones such as deception, out of a production model. |
