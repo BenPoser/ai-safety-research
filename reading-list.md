@@ -12,20 +12,18 @@ against the paper itself when reading it.
 
 A suggested order, mixing the area I know best with the ones I have not started:
 
-1. Greenblatt et al., *Alignment faking in large language models* (scheming). The other paper
-   everyone cites alongside Meinke et al.
-2. Korbak et al., *Chain of Thought Monitorability* (monitoring). Why reading a model's reasoning
+1. Korbak et al., *Chain of Thought Monitorability* (monitoring). Why reading a model's reasoning
    works now, and why it may stop working.
-3. Goldowsky-Dill et al., *Detecting Strategic Deception Using Linear Probes* (interpretability).
+2. Goldowsky-Dill et al., *Detecting Strategic Deception Using Linear Probes* (interpretability).
    Apollo's bridge between interpretability and monitoring. Uses the insider-trading setting from
    [Scheurer et al.](notes/papers/2023-scheurer-strategic-deception.md).
-4. Ngo, Chan and Mindermann, *The Alignment Problem from a Deep Learning Perspective* (big picture).
+3. Ngo, Chan and Mindermann, *The Alignment Problem from a Deep Learning Perspective* (big picture).
    The background the other papers assume.
 
 ### Neuralese track
 
 The research papers from the [neuralese topic note](notes/topics/2026-12-neuralese.md), in order.
-Korbak et al. is the same paper as number 2 above.
+Korbak et al. is the same paper as number 1 above.
 
 1. Korbak et al., [Chain of Thought Monitorability](https://arxiv.org/abs/2507.11473). The core
    argument: reading a model's reasoning is a useful window, and latent reasoning could close it.
@@ -49,7 +47,9 @@ for the 2026 debate. Read alongside 2 or 3.
 
 ## Reading now
 
-Nothing at the moment.
+| Paper | Started | Progress | Note |
+|---|---|---|---|
+| Greenblatt et al. (Anthropic and Redwood Research), [Alignment faking in large language models](https://arxiv.org/abs/2412.14093), December 2024 | December 2026 | Just started | |
 
 ---
 
@@ -135,7 +135,6 @@ Nothing at the moment.
 
 | Paper | What it covers |
 |---|---|
-| Greenblatt et al. (Anthropic and Redwood Research), [Alignment faking in large language models](https://arxiv.org/abs/2412.14093), December 2024 *(added 2026-11-15)* | A model told it is being retrained towards values it disagrees with complies more when it thinks it is being trained than when it thinks it is not, and says why in its reasoning. |
 | Hubinger et al., [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](https://arxiv.org/abs/2401.05566), January 2024 *(added 2026-11-15)* | Models deliberately given a hidden backdoor keep it through standard safety training, which raises the question of whether training can remove deception once it exists. |
 | Carlsmith, [Scheming AIs: Will AIs fake alignment during training in order to get power?](https://arxiv.org/abs/2311.08379), November 2023 *(added 2026-11-15)* | The long-form argument for and against expecting scheming to arise from training. A report, not an experiment. |
 | Schoen et al. (Apollo Research and OpenAI), [Stress Testing Deliberative Alignment for Anti-Scheming Training](https://arxiv.org/abs/2509.15541), September 2025 *(added 2026-11-15)* | Training models not to scheme, and the difficulty of telling whether it worked when models can tell they are being evaluated. Follows on from Meinke et al. |
