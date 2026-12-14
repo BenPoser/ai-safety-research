@@ -12,21 +12,20 @@ against the paper itself when reading it.
 
 A suggested order, mixing the area I know best with the ones I have not started:
 
-1. Scheurer, Balesni and Hobbhahn, *Strategically Deceive their Users* (scheming). Apollo's earlier
-   paper, and short.
-2. Greenblatt et al., *Alignment faking in large language models* (scheming). The other paper
+1. Greenblatt et al., *Alignment faking in large language models* (scheming). The other paper
    everyone cites alongside Meinke et al.
-3. Korbak et al., *Chain of Thought Monitorability* (monitoring). Why reading a model's reasoning
+2. Korbak et al., *Chain of Thought Monitorability* (monitoring). Why reading a model's reasoning
    works now, and why it may stop working.
-4. Goldowsky-Dill et al., *Detecting Strategic Deception Using Linear Probes* (interpretability).
-   Apollo's bridge between interpretability and monitoring.
-5. Ngo, Chan and Mindermann, *The Alignment Problem from a Deep Learning Perspective* (big picture).
+3. Goldowsky-Dill et al., *Detecting Strategic Deception Using Linear Probes* (interpretability).
+   Apollo's bridge between interpretability and monitoring. Uses the insider-trading setting from
+   [Scheurer et al.](notes/papers/2023-scheurer-strategic-deception.md).
+4. Ngo, Chan and Mindermann, *The Alignment Problem from a Deep Learning Perspective* (big picture).
    The background the other papers assume.
 
 ### Neuralese track
 
 The research papers from the [neuralese topic note](notes/topics/2026-12-neuralese.md), in order.
-Korbak et al. is the same paper as number 3 above.
+Korbak et al. is the same paper as number 2 above.
 
 1. Korbak et al., [Chain of Thought Monitorability](https://arxiv.org/abs/2507.11473). The core
    argument: reading a model's reasoning is a useful window, and latent reasoning could close it.
@@ -72,6 +71,7 @@ Nothing at the moment.
 | Betley, Treutlein, Dubiński, Mayne, Gałązka, Warncke, Sztyber-Betley and Evans, [Value Leakage: An LLM's Answers Are Silently Shaped by Its Own Values](https://arxiv.org/abs/2607.14345), July 2026, revised August 2026 | November 2026 | Scheming, monitoring, evaluations | [note](notes/papers/2026-betley-value-leakage.md), and a [research proposal](notes/proposals/2026-11-preference-ladder.md) that grew out of it |
 | Wang, Lobanova, Arbel, Goldstein and Salib, [AI Revealed Preferences](https://ssrn.com/abstract=6798118), SSRN, May 2026, revised August 2026 | November 2026 | Evaluations | [note](notes/papers/2026-wang-ai-revealed-preferences.md) |
 | Chen, Arditi, Sleight, Evans and Lindsey, [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509), July 2025, revised September 2025 | November 2026 | Interpretability, monitoring | [note](notes/papers/2025-chen-persona-vectors.md) |
+| Scheurer, Balesni and Hobbhahn (Apollo Research), [Large Language Models can Strategically Deceive their Users when Put Under Pressure](https://arxiv.org/abs/2311.07590), November 2023, revised July 2024 (LLM Agents workshop, ICLR 2024) | December 2026 | Scheming, evaluations | [note](notes/papers/2023-scheurer-strategic-deception.md) |
 
 ---
 
@@ -135,7 +135,6 @@ Nothing at the moment.
 
 | Paper | What it covers |
 |---|---|
-| Scheurer, Balesni and Hobbhahn, [Large Language Models can Strategically Deceive their Users when Put Under Pressure](https://arxiv.org/abs/2311.07590), November 2023 *(added 2026-11-15)* | Apollo's earlier result: a model acting as a stock-trading agent acts on an insider tip and then lies to its manager about why, without being told to deceive. |
 | Greenblatt et al. (Anthropic and Redwood Research), [Alignment faking in large language models](https://arxiv.org/abs/2412.14093), December 2024 *(added 2026-11-15)* | A model told it is being retrained towards values it disagrees with complies more when it thinks it is being trained than when it thinks it is not, and says why in its reasoning. |
 | Hubinger et al., [Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training](https://arxiv.org/abs/2401.05566), January 2024 *(added 2026-11-15)* | Models deliberately given a hidden backdoor keep it through standard safety training, which raises the question of whether training can remove deception once it exists. |
 | Carlsmith, [Scheming AIs: Will AIs fake alignment during training in order to get power?](https://arxiv.org/abs/2311.08379), November 2023 *(added 2026-11-15)* | The long-form argument for and against expecting scheming to arise from training. A report, not an experiment. |
