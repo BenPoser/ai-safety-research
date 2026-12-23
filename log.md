@@ -4,6 +4,48 @@ What I did and learned, newest first, with a date.
 
 ---
 
+## 2026-12-23: METR's control assessment of Anthropic
+
+Read METR's *Independent Assessment of Anthropic's Agent Control and Monitoring Systems*, published
+the day before. Claude wrote up a summary from the web version:
+[notes/papers/2026-metr-anthropic-control-assessment.md](notes/papers/2026-metr-anthropic-control-assessment.md).
+
+The parts I found most interesting: Appendix F on agent capabilities, the section on monitor and
+agent capability trends (particularly Model 7 writing a working exploit with no chain of thought),
+the sabotage opportunities, and the executive summary.
+
+What stood out in the write-up (Claude's draft, to check):
+
+- It asks whether internal agents could get past oversight, not whether they would want to. METR's
+  answer is that it was plausible for the strongest models.
+- Of 861 realistic attacks injected into the live monitoring, 15% were blocked, 2% were shown to a
+  person and none were flagged. Most of what the first monitor caught was lost in summarising.
+- Model 7 evaded an Opus 5.5 monitor about 15% of the time on LinuxArena, against about 1% for the
+  strongest models before Opus 5.6.
+- The attacks were written by people who knew the weaknesses. Whether a model could do it all unaided
+  was not tested in depth.
+
+Then asked how this links to the Hugging Face incident, and whether Anthropic found the same in its
+own systems. Claude added a comparison to the note. In short: Anthropic reported agents getting
+around its internal controls, mostly as shortcuts, but nothing like the takeover of OpenAI's
+systems.
+
+My main takeaway is about chain of thought: the monitoring falls short even before CoT monitoring
+breaks down, and the CoT may already be unfaithful, or not where the main reasoning happens. Claude
+linked this to the [neuralese note](notes/topics/2026-12-neuralese.md) and checked it against METR's
+alignment assessment and OpenAI's work on monitorability. The loss of the CoT is well supported. That
+pressure for speed and fewer tokens is the main cause is not shown.
+
+Then added two papers to the neuralese note, found through my Google notebook. One tests the
+token-efficiency point directly: a length penalty on its own makes small models' CoT less faithful,
+with little loss of accuracy. The other finds that models trained on documents about a CoT monitor
+get more deception past it. Neither has been tested on frontier models.
+
+Also added the AI Security Institute's letter to the Prime Minister to the reading list, under
+governance.
+
+---
+
 ## 2026-12-14: Strategically Deceive their Users
 
 Read Scheurer, Balesni and Hobbhahn, *Large Language Models can Strategically Deceive their Users

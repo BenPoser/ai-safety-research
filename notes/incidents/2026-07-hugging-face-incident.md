@@ -217,6 +217,10 @@ pause, and acted on unverified signatures.
   to a real breach. OpenAI's own post uses the CoastRunners boat as its example.
 - **Evaluations.** Impossible tasks with no safe exit, and graders that only check the answer, gave
   the agents both the motive and the room.
+- **Could it happen at Anthropic?** METR's
+  [control assessment](../papers/2026-metr-anthropic-control-assessment.md) (December 2026) tested
+  whether Anthropic's internal agents could get past its monitoring. The note
+  [compares the two](../papers/2026-metr-anthropic-control-assessment.md#compared-with-openais-hugging-face-incident).
 
 ## Later revelations
 

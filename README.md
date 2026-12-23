@@ -23,7 +23,7 @@ A repo for me to keep track of topics of interest in the AI Safety space.
 
 | Area | In short | Where I am |
 |---|---|---|
-| AI control | Keeping a possibly misaligned model from causing harm, assuming it may be trying to | Two papers read |
+| AI control | Keeping a possibly misaligned model from causing harm, assuming it may be trying to | Two papers and one independent assessment read |
 | Scheming and deception | Whether models pursue hidden goals and hide them from the people overseeing them | Three papers read, one research proposal drafted |
 | Monitoring agents and their reasoning | Watching what agents do and think, and how reliable that is | Papers to read |
 | Evaluations | Measuring dangerous capabilities and propensities, and what an evaluation can and cannot show | Not started |

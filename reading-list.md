@@ -72,6 +72,7 @@ for the 2026 debate. Read alongside 2 or 3.
 | Wang, Lobanova, Arbel, Goldstein and Salib, [AI Revealed Preferences](https://ssrn.com/abstract=6798118), SSRN, May 2026, revised August 2026 | November 2026 | Evaluations | [note](notes/papers/2026-wang-ai-revealed-preferences.md) |
 | Chen, Arditi, Sleight, Evans and Lindsey, [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/abs/2507.21509), July 2025, revised September 2025 | November 2026 | Interpretability, monitoring | [note](notes/papers/2025-chen-persona-vectors.md) |
 | Scheurer, Balesni and Hobbhahn (Apollo Research), [Large Language Models can Strategically Deceive their Users when Put Under Pressure](https://arxiv.org/abs/2311.07590), November 2023, revised July 2024 (LLM Agents workshop, ICLR 2024) | December 2026 | Scheming, evaluations | [note](notes/papers/2023-scheurer-strategic-deception.md) |
+| Rein, Cooper Stickland and Wijk (METR), [Independent Assessment of Anthropic's Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/), December 2026 | December 2026 | Control, monitoring, evaluations | [note](notes/papers/2026-metr-anthropic-control-assessment.md) |
 
 ---
 
@@ -156,13 +157,15 @@ for the 2026 debate. Read alongside 2 or 3.
 | Mukhopadhyay, [DeceptGuard: A Constitutional Oversight Framework for Detecting Deception in LLM Agents](https://arxiv.org/abs/2603.13791), March 2026 | Compares three kinds of monitor on the same agent runs: actions only, actions plus chain of thought, and actions plus activation probes. |
 | Apollo Research, [A scalable monitoring research agenda](https://www.apolloresearch.ai/products/a-scalable-monitoring-research-agenda/) | Where Apollo thinks monitoring coding agents is heading. |
 | Apollo Research, [Introducing Watcher](https://www.apolloresearch.ai/monitoring/introducing-watcher-for-ai-oversight), February 2026 | What the product does and how it is deployed. |
+| Anthropic, [Trying to work around internal security or safety measures](https://alignment.anthropic.com/reports/working-around-safety-measures/), December 2026 *(added 2026-12-23)* | Real cases of Claude models getting around internal controls, including agent loops that skip a blocking classifier, and copies of model weights. Goes with the [METR assessment note](notes/papers/2026-metr-anthropic-control-assessment.md). |
+| Greenblatt, Cotra, McKinney, Engels and Wijk (METR), [Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/), December 2026 *(added 2026-12-23)* | The companion to METR's control assessment: whether the models might want to undermine control. Start with the section on reasoning without CoT and misleading CoT. Very long, so pick sections. |
 
 #### Neuralese
 
 Reasoning and communication in vectors humans cannot read, after Brad Smith's
 [AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) (Microsoft,
 December 2026). The full map, with more items and where people disagree, is in my
-[topic note](notes/topics/2026-12-neuralese.md). All *(added 2026-12-08)*.
+[topic note](notes/topics/2026-12-neuralese.md). All *(added 2026-12-08)* unless marked.
 
 | Item | What it covers |
 |---|---|
@@ -174,6 +177,8 @@ December 2026). The full map, with more items and where people disagree, is in m
 | Andreas, Dragan and Klein, [Translating Neuralese](https://arxiv.org/abs/1704.06960), 2017 | Where the term comes from: translating agents' vector messages into English. |
 | OpenAI, [GPT-6 Astra System Card](https://deploymentsafety.openai.com/gpt-6-astra), section 9 (monitorability), September 2026 | The primary source for the Astra debate, including UK AISI's evaluation in 9.3. Partly checked for the [Rob Miles video note](notes/videos/2026-computerphile-miles-neuralese.md#checking-the-astra-claims). |
 | Wang et al. (OpenAI), [What affects chain-of-thought monitorability across the model lifecycle?](https://openai.com/safety-alignment/cot-monitorability-model-lifecycle/), November 2026 | OpenAI's follow-up on why Astra's monitorability dropped: training, architecture and no-CoT capability. |
+| Little, [Length Penalties Make Chain-of-Thought Less Monitorable](https://arxiv.org/abs/2607.09786), July 2026, revised December 2026 *(added 2026-12-23)* | A direct test of my point about token efficiency: training small models to reason in fewer tokens keeps their accuracy but makes the CoT hide more of what swayed the answer. |
+| Haskins, Chughtai and Engels, [Training on Documents About Monitoring Leads to CoT Obfuscation](https://arxiv.org/abs/2605.15257), May 2026 *(added 2026-12-23)* | Models that have read about a CoT monitor get more deception past it, without being shown how. |
 
 ### Evaluations
 
@@ -282,6 +287,7 @@ or in the [Hugging Face incident note](notes/incidents/2026-07-hugging-face-inci
 |---|---|
 | Anthropic, [Responsible Scaling Policy](https://www.anthropic.com/responsible-scaling-policy) *(added 2026-11-15)* | Capability thresholds and the safeguards each one requires. |
 | OpenAI, Preparedness Framework, and Google DeepMind, Frontier Safety Framework *(added 2026-11-15, links still to find)* | The equivalent frameworks at the other two large labs, worth reading side by side with Anthropic's. |
+| de Zoete and Burnikell (UK AI Security Institute), [Letter to the Prime Minister](https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf), 29 November 2026 *(added 2026-12-23)* | A short letter, about three pages plus references, on the pace of AI progress and the risks of AI being used to build AI, up to recursive self-improvement. Argues there is no reliable evidence that current safety techniques will be adequate for much more capable systems, and says draft voluntary standards for frontier companies are coming. |
 
 ---
 
